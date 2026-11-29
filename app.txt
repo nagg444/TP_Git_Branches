@@ -1,2 +1,2 @@
 Version initiale de l'application.
-Ligne modifiée par A.
+Ligne modifiée par A et B.
